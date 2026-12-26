@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!--
+    PLACEHOLDER LEVEL - copy this folder to start a new level.
+    Comments marked TODO are the parts to change. Everything else can stay as it is.
+  -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- TODO: the text on the browser tab -->
+    <title>Level 0 - Level Name</title>
+    <!-- Shared page styling for every tutorial level -->
+    <link rel="stylesheet" href="../../tutorial.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- HEADER: where you are, the title, and links to the levels before and after -->
+      <header class="top">
+        <div>
+          <!-- TODO: tier number, tier name, level number -->
+          <p class="crumb">Tier 0 · Placeholder · Level 0</p>
+          <!-- TODO: title and difficulty (★☆☆, ★★☆ or ★★★) -->
+          <h1>Level Name <span class="stars" title="Difficulty">★☆☆</span></h1>
+        </div>
+        <nav class="nav">
+          <!-- A <span> is greyed out, for when there's no level to go to.
+               TODO: when there is one, use a link instead:
+               <a href="../01-next-level/index.html">Next: Next Level →</a> -->
+          <span>← Previous</span>
+          <span>Next →</span>
+        </nav>
+      </header>
+
+      <div class="layout">
+        <!-- LEFT: the sketch, which stays in view while you scroll the tips -->
+        <div class="play">
+          <!-- p5.js automatically puts the canvas inside <main>, so leave this empty -->
+          <main class="stage"></main>
+          <p class="hint">This is <code>class="hint"</code>: one small line under the sketch.</p>
+
+          <section class="card">
+            <h2>Controls</h2>
+            <!-- One <li> per control. The labels light up while held, thanks to tutorial.js:
+                 data-code is the key's code ("KeyA", "Space", "ArrowUp"), data-mouse is "left", "center" or "right" -->
+            <ul class="controls">
+              <li>Change colour <span class="keys"><kbd data-mouse="left">Click</kbd> <span class="or">or</span> <kbd data-code="Space">Space</kbd></span></li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- RIGHT: the tips. Use as many cards as the level needs, in this order -->
+        <aside class="tips">
+          <!-- Blue edge: the ONE thing to remember from this level -->
+          <section class="card idea">
+            <h2>💡 The big idea: one sentence</h2>
+            <p><strong>Placeholder.</strong> This is <code>class="card idea"</code>. Use it once per level, for the one thing to remember if everything else is forgotten.</p>
+          </section>
+
+          <!-- Plain: explains one part of the code -->
+          <section class="card">
+            <h2>How one part works</h2>
+            <p><strong>Placeholder.</strong> This is a plain <code>class="card"</code>. Explain one piece of the code and show the lines that matter:</p>
+<pre><code>if (key === " ") {
+  changeColour();
+}</code></pre>
+            <!-- Points the reader to the matching numbered section in sketch.js -->
+            <p class="section-ref">sketch.js → section 4</p>
+          </section>
+
+          <section class="card">
+            <h2>Comparing things</h2>
+            <p><strong>Placeholder.</strong> A table is good for "this one or that one?" questions:</p>
+            <table>
+              <tr><th></th><th>What it does</th><th>Used for</th></tr>
+              <tr><td><code>setup()</code></td><td>Runs once</td><td>Getting ready</td></tr>
+              <tr><td><code>draw()</code></td><td>Runs every frame</td><td>Drawing and moving</td></tr>
+            </table>
+          </section>
+
+          <!-- Orange: mistakes people really make -->
+          <section class="card warn">
+            <h2>⚠️ Watch out</h2>
+            <ul>
+              <li><strong>Placeholder.</strong> This is <code>class="card warn"</code>, for common mistakes and surprises.</li>
+              <li>In code on this page, write <code>&amp;lt;</code> for &lt; and <code>&amp;amp;</code> for &amp;, or the browser may read it as HTML.</li>
+            </ul>
+          </section>
+
+          <!-- Green: challenges, easy to hard. Match the TRY IT YOURSELF list in sketch.js -->
+          <section class="card try">
+            <h2>✏️ Try it yourself</h2>
+            <ol>
+              <li>Change <code>circleSize</code> to 50, then 300. (Start with changing one number.)</li>
+              <li>Make the circle follow the mouse. (Then something small to add.)</li>
+              <li><strong>Bug hunt:</strong> move <code>changeColour()</code> into <code>draw()</code>. What happens, and why? (End with breaking something on purpose.)</li>
+            </ol>
+          </section>
+        </aside>
+      </div>
+    </div>
+
+    <!-- p5.js lives two folders up, in the Tutorial folder, so every level shares one copy -->
+    <script src="../../p5.min.js"></script>
+    <script src="../../tutorial.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
