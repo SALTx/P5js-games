@@ -1,0 +1,5 @@
+Tutorial plan
+
+1) Primitive shapes
+2) Color and conditional statements
+3) Input
