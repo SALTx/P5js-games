@@ -1,5 +1,18 @@
 Tutorial plan
 
+
+# Beginner
+
 1) Primitive shapes
-2) Color and conditional statements
+Drawing shapes such as Ellipses and Rectangles
+Filling in color
+
+2) Conditional statements
+branching out code using conditional statements
+
 3) Input
+handling keyboard and mouse input
+
+# Intermediate
+
+4) 
