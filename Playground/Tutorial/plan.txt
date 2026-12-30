@@ -1,18 +1,43 @@
 Tutorial plan
 
+# How the plan is organized
+
+3 Sections, 10 Tiers, 4 Levels per tier
+
+Beginner        Tiers 0-3       Levels 1-16     Starts with zero programming knowledge
+Intermediate    Tiers 4-6       Levels 17-28    Can write a small sketch alone
+Expert          Tiers 7-9       Levels 29-40    Can wriet a fill game alone
 
 # Beginner
 
-1) Primitive shapes
-Drawing shapes such as Ellipses and Rectangles
-Filling in color
+## Tier 0: Getting stsarted
 
-2) Conditional statements
-branching out code using conditional statements
+1) Your first sketch
+Covers: What a program is (instructions, run in order), opening the project,
+        sketch.js, setup(), createCanvas(), background(), saving and refreshing,
+        comments
+Make:   A colored canvas, changed by editing numbers
+Watch:  forgetting to save. Dont jump to functions just set, just explain that
+        The code goes between the {} blocks runs once at the start
 
-3) Input
-handling keyboard and mouse input
+2) Primitive shapes
+covers: x and y, y goes down, circle(), ellipse(), rect(), line(), triangle()
+Make:   A face or a house
+Watch:  Expecting y to go down like in geometry. Where the shapes draw from 
+        (i.e. rect with its corner, and circle from center)
 
-# Intermediate
+3) Filling in color
+Covers: fill(), stroke(), noStroke(), strokeWeight(), RGB values,
+        How later shapes are covered by earlier fill statements
+Make:   Color the drawing from level 2
+Watch:  fill() affects everything AFTER it, but doesnt touch the shape before
+        p.s. We havent started with the draw function just yet
 
-4) 
+4) When it breaks
+Covers: Opening the console (use f12), reading a red error and the line it came from.
+        Changing just one thing at a time.
+Make:   Fix a sketch with 5 mistakes planted in it
+TODO:   Come up with the mistakes
+Watch:  Explaining that errors arent a sign of poor skill, and its something
+        that all programmers will see. Especially the skilled ones because
+        they expirement and make better things.
