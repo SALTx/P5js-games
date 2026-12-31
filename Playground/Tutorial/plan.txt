@@ -41,3 +41,32 @@ TODO:   Come up with the mistakes
 Watch:  Explaining that errors arent a sign of poor skill, and its something
         that all programmers will see. Especially the skilled ones because
         they expirement and make better things.
+
+## Tier 1: Making it move
+
+5) Variables
+covers: let, giving a value, changing it, naming things.
+        Datatypes like number and text (strings)
+Make:   the level 3 drawing, moved by changing one variable
+Watch:  = means "set the value" and not "is equal to"
+        x = x + 1 looks impossible until that is clear
+NOTE:   its going to be hard to show things actually moving since we havent covered draw function yet. this is just showign how to set values first not change them
+
+6) Animation
+Covers: draw function running at 60 times a second, += and -=
+        why background function goes inside the draw function
+        (To avoid the trail effect)
+Make:   A ball that travels across the screen
+Watch:  Creating the variable inside draw resets it every frame
+        Show the trail you egt without background inside draw
+
+7) Useful numbers and text
+Covers: width, height, frameCount, random(), text(), textSize()
+Make:   A starry sky with a title, and stars that twinkle.
+Watch:  random() in draw picks again every frame, so things jump around
+
+8) Conditional statements
+Covers: if, true and false, < > <= => ===, else
+Make:   A ball that bounces off both sides
+Watch:  = inside an if statement acts as an assignment instead of comparison
+Note:   I might want to explain L and R values but in a way that isnt so complicated
